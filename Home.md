@@ -9,4 +9,4 @@ Now, you have a place to record those pesky discoveries, and make it easier to f
 - *nix
     - Ubuntu
         - 16.04
-            - [Installing NodeJs, NPM, and Build Essentials on Ubuntu 16.04]()
+            - [Installing NodeJs, NPM, and Build Essentials on Ubuntu 16.04](https://github.com/StellarNotions/stellar-wiki/wiki/Installing-NodeJs,-NPM,-and-Build-Essentials-on-Ubuntu-16.04)
