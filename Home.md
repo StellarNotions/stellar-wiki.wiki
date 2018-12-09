@@ -19,4 +19,4 @@ Now, you have a place to record those pesky discoveries, and make it easier to f
 ](https://github.com/StellarNotions/stellar-wiki/wiki/Build-a-Docker-Container-from-a-Docker-Image)
 - Blockchain
     - Ethereum
-        - [Setting up a node using go-ethereum](https://github.com/StellarNotions/stellar-wiki/wiki/Setting-Up-A-Node-Using-Go-Ethereum)
+        - [Setting Up A Node Using Go Ethereum](https://github.com/StellarNotions/stellar-wiki/wiki/Setting-Up-A-Node-Using-Go-Ethereum)
