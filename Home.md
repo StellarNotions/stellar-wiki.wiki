@@ -20,3 +20,6 @@ Now, you have a place to record those pesky discoveries, and make it easier to f
 - Blockchain
     - Ethereum
         - [Setting Up A Node Using Go Ethereum](https://github.com/StellarNotions/stellar-wiki/wiki/Setting-Up-A-Node-Using-Go-Ethereum)
+        - Solidity
+            - Learning
+                - [Learning Solidity](https://github.com/StellarNotions/stellar-wiki/wiki/Learning-Solidity)
