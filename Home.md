@@ -23,3 +23,6 @@ Now, you have a place to record those pesky discoveries, and make it easier to f
         - Solidity
             - Learning
                 - [Learning Solidity](https://github.com/StellarNotions/stellar-wiki/wiki/Learning-Solidity)
+- CSS
+    - Positioning
+        - [Setting A Background Image that Scales](https://github.com/StellarNotions/stellar-wiki/wiki/Setting-A-Background-Image-that-Scales)
