@@ -6,19 +6,19 @@ Now, you have a place to record those pesky discoveries, and make it easier to f
 
 ## Table of Contents
 
-- *nix
-    - Ubuntu
+- ## *nix
+    - ### Ubuntu
         - 16.04
             - [Installing NodeJs, NPM, and Build Essentials on Ubuntu 16.04](https://github.com/StellarNotions/stellar-wiki/wiki/Installing-NodeJs,-NPM,-and-Build-Essentials-on-Ubuntu-16.04)
-    - SSH
+    - ### SSH
         - [SSH Key Forwarding](https://github.com/StellarNotions/stellar-wiki/wiki/SSH-Key-Forwarding)
-- Docker
-    - Building
+- ## Docker
+    - ### Building
         - [Build a Docker Image from a Dockerfile](https://github.com/StellarNotions/stellar-wiki/wiki/Build-a-Docker-Image-from-a-Dockerfile)
         - [Build a Docker Container from a Docker Image
 ](https://github.com/StellarNotions/stellar-wiki/wiki/Build-a-Docker-Container-from-a-Docker-Image)
-- Blockchain
-    - Ethereum
+- ## Blockchain
+    - ### Ethereum
         - [Setting Up A Node Using Go Ethereum](https://github.com/StellarNotions/stellar-wiki/wiki/Setting-Up-A-Node-Using-Go-Ethereum)
         - [Generate QR Code for Ethereum Address](https://cwaqrgen.com/eth)
         - Solidity
@@ -26,6 +26,6 @@ Now, you have a place to record those pesky discoveries, and make it easier to f
                 - [Learning Solidity](https://github.com/StellarNotions/stellar-wiki/wiki/Learning-Solidity)
         - [Go Ethereum (Geth)](https://github.com/ethereum/go-ethereum)
             - [Management API Docs](https://github.com/ethereum/go-ethereum/wiki/Management-APIs)
-- CSS
-    - Positioning
+- ## CSS
+    - ### Positioning
         - [Setting A Background Image that Scales](https://github.com/StellarNotions/stellar-wiki/wiki/Setting-A-Background-Image-that-Scales)
