@@ -1,8 +1,8 @@
 # Welcome to the stellar-wiki wiki!
 
-This is a collection of useful code snippets used for a specific purpose. Usually, you use these snippets every once in a while, but it's been long enough that you've likely forgotten the exact syntax, or a workaround you always have to do.
+This is a collection of useful code snippets used for a specific purpose. Usually, you use these snippets every once in a while, but it's been long enough that you've likely forgotten the exact syntax or a workaround you always have to do.
 
-Now, you have a place to record those pesky discoveries, and make it easier to find them again in the future - instead of having to hunt down that one article you used last time.
+Now, you have a place to record those pesky discoveries and make it easier to find them again in the future - instead of having to hunt down that one article you used last time.
 
 ## Table of Contents
 
@@ -18,6 +18,8 @@ Now, you have a place to record those pesky discoveries, and make it easier to f
         - [Build a Docker Container from a Docker Image
 ](https://github.com/StellarNotions/stellar-wiki/wiki/Build-a-Docker-Container-from-a-Docker-Image)
 - ## Blockchain
+    - ### General
+        - [What's A Blockchain Oracle?](https://blockchainhub.net/blockchain-oracles/)
     - ### Ethereum
         - [Setting Up A Node Using Go Ethereum](https://github.com/StellarNotions/stellar-wiki/wiki/Setting-Up-A-Node-Using-Go-Ethereum)
         - [Generate QR Code for Ethereum Address](https://cwaqrgen.com/eth)
