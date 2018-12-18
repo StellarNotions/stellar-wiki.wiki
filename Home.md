@@ -12,11 +12,6 @@ Now, you have a place to record those pesky discoveries and make it easier to fi
             - [Installing NodeJs, NPM, and Build Essentials on Ubuntu 16.04](https://github.com/StellarNotions/stellar-wiki/wiki/Installing-NodeJs,-NPM,-and-Build-Essentials-on-Ubuntu-16.04)
     - ### SSH
         - [SSH Key Forwarding](https://github.com/StellarNotions/stellar-wiki/wiki/SSH-Key-Forwarding)
-- ## Docker
-    - ### Building
-        - [Build a Docker Image from a Dockerfile](https://github.com/StellarNotions/stellar-wiki/wiki/Build-a-Docker-Image-from-a-Dockerfile)
-        - [Build a Docker Container from a Docker Image
-](https://github.com/StellarNotions/stellar-wiki/wiki/Build-a-Docker-Container-from-a-Docker-Image)
 - ## Blockchain
     - ### General
         - [What's A Blockchain Oracle?](https://blockchainhub.net/blockchain-oracles/)
@@ -31,3 +26,10 @@ Now, you have a place to record those pesky discoveries and make it easier to fi
 - ## CSS
     - ### Positioning
         - [Setting A Background Image that Scales](https://github.com/StellarNotions/stellar-wiki/wiki/Setting-A-Background-Image-that-Scales)
+- ## Docker
+    - ### Building
+        - [Build a Docker Image from a Dockerfile](https://github.com/StellarNotions/stellar-wiki/wiki/Build-a-Docker-Image-from-a-Dockerfile)
+        - [Build a Docker Container from a Docker Image
+](https://github.com/StellarNotions/stellar-wiki/wiki/Build-a-Docker-Container-from-a-Docker-Image)
+- ## Git
+    - [How to Sync Forked Repository with Master Repository](https://github.com/StellarNotions/stellar-wiki/wiki/How-to-Sync-Forked-Repository-with-Master-Repository)
