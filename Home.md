@@ -7,6 +7,7 @@ Now, you have a place to record those pesky discoveries and make it easier to fi
 ## Table of Contents
 
 - ## *nix
+    - [How to SCP (Secure Copy) a file into an AWS EC2 Instance](https://github.com/StellarNotions/stellar-wiki/wiki/How-to-SCP-(Secure-Copy)-a-file-into-an-AWS-EC2-Instance)
     - ### Ubuntu
         - 16.04
             - [Installing NodeJs, NPM, and Build Essentials on Ubuntu 16.04](https://github.com/StellarNotions/stellar-wiki/wiki/Installing-NodeJs,-NPM,-and-Build-Essentials-on-Ubuntu-16.04)
