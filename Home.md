@@ -23,7 +23,6 @@ Now, you have a place to record those pesky discoveries and make it easier to fi
         - Solidity
             - [Add Syntax Highlighting to Solidity Files in Github](https://github.com/StellarNotions/stellar-wiki/wiki/Add-Syntax-Highlighting-to-Solidity-Files-in-Github)
             - Learning
-                - [Learning Solidity](https://github.com/StellarNotions/stellar-wiki/wiki/Learning-Solidity)
         - [Go Ethereum (Geth)](https://github.com/ethereum/go-ethereum)
             - [Management API Docs](https://github.com/ethereum/go-ethereum/wiki/Management-APIs)
 - ## CSS
