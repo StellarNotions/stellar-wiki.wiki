@@ -21,6 +21,7 @@ Now, you have a place to record those pesky discoveries and make it easier to fi
         - [Setting Up A Node Using Go Ethereum](https://github.com/StellarNotions/stellar-wiki/wiki/Setting-Up-A-Node-Using-Go-Ethereum)
         - [Generate QR Code for Ethereum Address](https://cwaqrgen.com/eth)
         - Solidity
+            - [Add Syntax Highlighting to Solidity Files in Github](https://github.com/StellarNotions/stellar-wiki/wiki/Add-Syntax-Highlighting-to-Solidity-Files-in-Github)
             - Learning
                 - [Learning Solidity](https://github.com/StellarNotions/stellar-wiki/wiki/Learning-Solidity)
         - [Go Ethereum (Geth)](https://github.com/ethereum/go-ethereum)
