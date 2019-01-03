@@ -35,3 +35,4 @@ Now, you have a place to record those pesky discoveries and make it easier to fi
 ](https://github.com/StellarNotions/stellar-wiki/wiki/Build-a-Docker-Container-from-a-Docker-Image)
 - ## Git
     - [How to Sync Forked Repository with Master Repository](https://github.com/StellarNotions/stellar-wiki/wiki/How-to-Sync-Forked-Repository-with-Master-Repository)
+    - [How to Clone a Specific Branch from Remote Git Repository](https://github.com/StellarNotions/stellar-wiki/wiki/How-to-Clone-a-Specific-Branch-from-Remote-Git-Repository)
