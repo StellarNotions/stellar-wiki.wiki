@@ -1,0 +1,1 @@
+`screen -X -S [session name or id you want to kill] quit`
