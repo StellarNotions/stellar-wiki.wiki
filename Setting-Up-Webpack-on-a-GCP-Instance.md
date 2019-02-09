@@ -1,0 +1,5 @@
+```javascript
+devServer: {
+    disableHostCheck: true,
+}
+```
