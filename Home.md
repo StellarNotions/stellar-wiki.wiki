@@ -14,6 +14,7 @@ Now, you have a place to record those pesky discoveries and make it easier to fi
             - [Installing NodeJs, NPM, and Build Essentials on Ubuntu 16.04](https://github.com/StellarNotions/stellar-wiki/wiki/Installing-NodeJs,-NPM,-and-Build-Essentials-on-Ubuntu-16.04)
     - ### SSH
         - [SSH Key Forwarding](https://github.com/StellarNotions/stellar-wiki/wiki/SSH-Key-Forwarding)
+        - [SSH Key Gen Using ed25519](https://github.com/StellarNotions/stellar-wiki/wiki/SSH-Key-Gen-Using-ed25519)
 - ## Blockchain
     - ### General
         - [What's A Blockchain Oracle?](https://blockchainhub.net/blockchain-oracles/)
